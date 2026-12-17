@@ -1,10 +1,8 @@
-# Environment variables and secrets
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
 
-# Python cache and test artifacts
 __pycache__/
 *.py[cod]
 *$py.class
@@ -15,64 +13,47 @@ __pycache__/
 .coverage.*
 htmlcov/
 
-# Virtual environments
 venv/
 .venv/
 env/
 ENV/
 
-# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Operating system files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Jupyter
 .ipynb_checkpoints/
 
-# Logs and temporary files
 *.log
 *.tmp
 temp/
 tmp/
 
-# Build and distribution
 build/
 dist/
 *.egg-info/
 
-# Generated documents and outputs
 outputs/
 generated/
 *.generated.pdf
 *.generated.docx
-
-# Evaluation results
 eval/results/
 eval/reports/
-
-# User uploads and temporary media
 uploads/
 *.upload
 *.wav
 *.mp3
 *.m4a
 *.ogg
-
-# Local databases and indexes
 *.db
 *.sqlite3
 *.index
-
-# Streamlit cache
 .streamlit/cache/
-
-# Keep shared legal PDFs and demo fixtures tracked
 !laws/*.pdf
 !demo/*.txt
 !demo/*_result.json
