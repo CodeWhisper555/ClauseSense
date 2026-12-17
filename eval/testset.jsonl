@@ -1,0 +1,100 @@
+{"pack_id": "tenancy", "label": "match", "state": "Other", "query": "Landlord withholding security deposit after tenant vacated flat with written notice"}
+{"pack_id": "tenancy", "label": "match", "state": "AP", "query": "Written tenancy agreement registration and rent increase notice in urban area"}
+{"pack_id": "tenancy", "label": "match", "state": "Other", "query": "Notice period to terminate monthly lease of immovable property"}
+{"pack_id": "tenancy", "label": "match", "state": "Other", "query": "Stamp duty payable on lease instrument for more than one year"}
+{"pack_id": "tenancy", "label": "match", "state": "Other", "query": "Registration requirement for residential lease exceeding eleven months"}
+{"pack_id": "tenancy", "label": "match", "state": "AP", "query": "Tenant obligations for normal wear and tear repairs in rented house"}
+{"pack_id": "tenancy", "label": "match", "state": "Other", "query": "Limitation period to sue for arrears of rent"}
+{"pack_id": "tenancy", "label": "match", "state": "AP", "query": "Eviction notice grounds when tenant defaults on rent payment"}
+{"pack_id": "tenancy", "label": "match", "state": "Other", "query": "Rights and liabilities of lessor and lessee upon handover of possession"}
+{"pack_id": "tenancy", "label": "match", "state": "Other", "query": "Lock-in period deduction from security deposit in rental agreement"}
+{"pack_id": "tenancy", "label": "unrelated", "State": "Other", "state": "Other", "query": "How to configure Wi-Fi router DNS settings at home"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "Recipe for baking chocolate chip cookies without eggs"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "Astronomy facts about Saturn rings and moons"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "Cricket World Cup batting average statistics"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "Best fertilizer schedule for indoor tomato plants"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "Python list comprehension syntax tutorial"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "Symptoms of vitamin D deficiency in winter"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "How to tune an acoustic guitar by ear"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "Weather forecast for coastal fishing boats"}
+{"pack_id": "tenancy", "label": "unrelated", "state": "Other", "query": "History of steam locomotives in the nineteenth century"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Compensation for loss or damage caused by breach of contract"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Agreement in restraint of trade voidness and exceptions"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Liquidated damages and penalty clause enforcement on breach"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Contract of indemnity rights of indemnity holder when sued"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Specific performance of a contract when damages are inadequate"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Free consent, coercion, misrepresentation, and voidable agreements"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Contingent contract performance and impossible events"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Limitation period for filing a suit on breach of written agreement"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Injunction to prevent breach of negative covenant in agreement"}
+{"pack_id": "contracts", "label": "match", "state": "Other", "query": "Discharge of contract by mutual rescission or novation"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "How to replace windshield wiper blades on a sedan"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Marathon training hydration guide for beginners"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Origami paper crane folding instructions"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Deep sea hydrothermal vent ecosystems"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Chess opening theory Sicilian Defense"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Sourdough bread starter fermentation timing"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Photosynthesis chlorophyll absorption spectrum"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Migratory routes of Arctic terns"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Watercolor wet on wet painting technique"}
+{"pack_id": "contracts", "label": "unrelated", "state": "Other", "query": "Solar eclipse pinhole camera DIY project"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Defective goods delivered online and seller refuses refund or replacement"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Deficiency in service by service provider and consumer complaint"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Unfair trade practice and misleading advertisement on e-commerce site"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "District Consumer Disputes Redressal Commission pecuniary jurisdiction"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Product liability action against manufacturer for defective product"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Time limit for filing a consumer complaint from cause of action"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Unfair contract terms imposed on a consumer"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Mediation settlement of consumer dispute"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Appeal against order of District Commission to State Commission"}
+{"pack_id": "consumer", "label": "match", "state": "Other", "query": "Penalty for non-compliance with Consumer Commission order"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "How to install ceramic floor tiles in a bathroom"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Comparison of DSLR camera aperture settings"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Tectonic plate boundaries in the Pacific Ring of Fire"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Classical music Baroque harpsichord composers"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Care instructions for freshwater aquarium neon tetras"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "How to knit a basic garter stitch scarf"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Average altitude of geostationary satellites"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Pruning rose bushes before spring bloom"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Rules of doubles badminton court scoring"}
+{"pack_id": "consumer", "label": "unrelated", "state": "Other", "query": "Volcanic basalt rock mineral composition"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "NBFC recovery agents calling borrower at night and harassing family"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Key Facts Statement disclosure before loan sanction by NBFC"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Penal charges on loan default instead of compounding penal interest"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Foreclosure and prepayment charges on floating rate loan"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Fair Practices Code notice before repossession of financed vehicle"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Transparency in interest rate and processing fee disclosure"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Grievance redressal officer escalation for NBFC borrower complaint"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Loan sanction letter in vernacular language understood by borrower"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Release of original movable or immovable property documents after full repayment"}
+{"pack_id": "banking", "label": "match", "state": "Other", "query": "Digital lending app recovery conduct and borrower privacy"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Steps to propagate monstera deliciosa stem cuttings"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Olympic 100 meter sprint world record progression"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "How to season a cast iron skillet with oil"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Anatomy of honeybee pollination"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Introduction to Morse code dots and dashes"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Mountain biking suspension fork PSI chart"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Causes of northern lights aurora borealis"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "How to make vegetable stock from kitchen scraps"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Typography kerning and leading basics"}
+{"pack_id": "banking", "label": "unrelated", "state": "Other", "query": "Life cycle of monarch butterflies"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Procedure for recording First Information Report at police station"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Offence of cheating and dishonestly inducing delivery of property"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Criminal intimidation and threat to cause injury"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Admissibility of electronic and digital records as evidence"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Police notice for appearance and conditions before arrest"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Criminal breach of trust regarding entrusted property"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Zero FIR registration regardless of territorial jurisdiction"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Bail provisions for bailable and non-bailable offences"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Voluntarily causing hurt and medical examination report"}
+{"pack_id": "criminal", "label": "match", "state": "Other", "query": "Forgery of electronic record or valuable security"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "How to fold a fitted bedsheet neatly"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "Best soil pH for growing blueberries"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "How microwave ovens heat water molecules"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "Calligraphy nib sizes for italic script"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "Differences between cumulus and cirrus clouds"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "How to clean suede shoes safely"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "Basics of sourdough pizza dough hydration"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "History of sundials in ancient Egypt"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "Tuning standard for a five string banjo"}
+{"pack_id": "criminal", "label": "unrelated", "state": "Other", "query": "Care guide for indoor peace lily plants"}
