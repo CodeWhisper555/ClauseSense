@@ -1,0 +1,186 @@
+{
+  "demo_name": "consumer",
+  "saved_at": "2026-12-17T10:19:37.876541+00:00",
+  "pipeline_result": {
+    "case_id": "case_959acda20b",
+    "status": "ok",
+    "coverage": "law-backed",
+    "category": "consumer",
+    "classification": {
+      "suggested_category": "consumer",
+      "supported": true,
+      "confirmed": true,
+      "model_used": "",
+      "reason": "Confirmed by user."
+    },
+    "retrieval": {
+      "status": "ok",
+      "blocked": false,
+      "pack_id": "consumer",
+      "jurisdiction_mode": "central",
+      "hits": [
+        {
+          "chunk": {
+            "chunk_id": "consumer_protection_act_2019.pdf::s210_1",
+            "doc": "consumer_protection_act_2019.pdf",
+            "doc_name": "Consumer Protection Act, 2019",
+            "section": "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product",
+            "page": 33,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central consumer protection law across India",
+            "text": "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or (b) the product is defective in design; or (c) there is a deviation from manufacturing specifications; or IndiaCode 34 (d) the product does not conform to the express warranty; or (e) the product fails to contain adequate instructions of correct usage to prevent any harm or any warning regarding improper or incorrect usage. (2) A product manufacturer shall be liable in a product liability action even if he proves that he was not negligent or fraudulent in making the express warranty of a product.",
+            "word_count": 109
+          },
+          "score": 0.6741891503334045
+        },
+        {
+          "chunk": {
+            "chunk_id": "consumer_protection_act_2019.pdf::s212_1",
+            "doc": "consumer_protection_act_2019.pdf",
+            "doc_name": "Consumer Protection Act, 2019",
+            "section": "86. Liability of product sellers.—A product seller who is not a product manufacturer shall be liable",
+            "page": 34,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central consumer protection law across India",
+            "text": "86. Liability of product sellers.—A product seller who is not a product manufacturer shall be liable in a product liability action, if— (a) he has exercised substantial control over the designing, testing, manufacturing, packaging or labelling of a product that caused harm; or (b) he has altered or modified the product and such alteration or modification was the substantial factor in causing the harm; or (c) he has made an express warranty of a product independent of any express warranty made by a manufacturer and such product failed to conform to the express warranty made by the product seller which caused the harm; or (d) the product has been sold by him and the identity of product manufacturer of such product is not known, or if known, the service of notice or process or warrant cannot be effected on him or he is not subject to the law which is in force in India or the order, if any, passed or to be passed cannot be enforced against him; or",
+            "word_count": 170
+          },
+          "score": 0.5951201915740967
+        },
+        {
+          "chunk": {
+            "chunk_id": "consumer_protection_act_2019.pdf::s208_1",
+            "doc": "consumer_protection_act_2019.pdf",
+            "doc_name": "Consumer Protection Act, 2019",
+            "section": "82. Application of Chapter.—This Chapter shall apply to every claim for compensation under a",
+            "page": 33,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central consumer protection law across India",
+            "text": "82. Application of Chapter.—This Chapter shall apply to every claim for compensation under a product liability action by a complainant for any harm caused by a defective product manufactured by a product manufacturer or serviced by a product service provider or sold by a product seller.",
+            "word_count": 46
+          },
+          "score": 0.5254502892494202
+        }
+      ],
+      "reason": "",
+      "llm_calls": 0
+    },
+    "answer": {
+      "status": "ok",
+      "coverage": "law-backed",
+      "summary": "The manufacturer can be held liable because the washing machine has a manufacturing defect and does not meet the express warranty. Under the consumer protection act, a product manufacturer is liable for such defects.",
+      "plain_english": "The manufacturer can be held liable because the washing machine has a manufacturing defect and does not meet the express warranty. Under the consumer protection act, a product manufacturer is liable for such defects.",
+      "translated_summary": null,
+      "speakable_chunks": [
+        "The manufacturer can be held liable because the washing machine has a manufacturing defect and does not meet the express warranty. Under the consumer protection act, a product manufacturer is liable for such defects."
+      ],
+      "citations": [
+        {
+          "doc": "consumer_protection_act_2019.pdf",
+          "doc_name": "Consumer Protection Act, 2019",
+          "section": "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product",
+          "page": 33,
+          "excerpt": "A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or (b) the product is defective in design; or (c) there is a deviation from manufacturing specifications; or IndiaCode 34 (d) the product does not conform to the express warranty; or (e) the product fails to contain adequate instructions of correct usage to prevent any harm or any warning regarding improper or incorrect usage.",
+          "jurisdiction": "central",
+          "source_url": "",
+          "last_verified": "",
+          "applicability_note": "Central consumer protection law across India"
+        }
+      ],
+      "model_used": "openai/gpt-oss-120b",
+      "verified": true,
+      "reason": "",
+      "llm_calls": 2
+    },
+    "citations": [
+      {
+        "doc": "consumer_protection_act_2019.pdf",
+        "doc_name": "Consumer Protection Act, 2019",
+        "section": "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product",
+        "page": 33,
+        "excerpt": "A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or (b) the product is defective in design; or (c) there is a deviation from manufacturing specifications; or IndiaCode 34 (d) the product does not conform to the express warranty; or (e) the product fails to contain adequate instructions of correct usage to prevent any harm or any warning regarding improper or incorrect usage.",
+        "jurisdiction": "central",
+        "source_url": "",
+        "last_verified": "",
+        "applicability_note": "Central consumer protection law across India"
+      }
+    ],
+    "procedure": {
+      "steps": [],
+      "what_follows": [],
+      "documents": [],
+      "has_verified_procedure": false,
+      "gap_notice": "Not verified, ask legal aid"
+    },
+    "urgent_message": "",
+    "reason": ""
+  },
+  "findings": [
+    {
+      "clause_index": 1,
+      "clause_page": 1,
+      "clause_text": "Clause 1: Defective Product & Product Manufacturer Express Warranty Liability I purchased a washing machine manufactured by a domestic appliance company for Rs. 24,500. The product contains a manufacturing defect in its drum, stopped working within two days, and does not conform to the express warranty made by the product manufacturer.",
+      "clause_type": "defective_goods",
+      "risk_level": "review",
+      "explanation": "The washing machine contains a manufacturing defect and does not conform to the express warranty, which is worth reviewing under manufacturer liability rules.",
+      "rule_doc": "consumer_protection_act_2019.pdf",
+      "rule_section": "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product",
+      "rule_excerpt": "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or (b) the product is defective in design; or (c) there is a deviation from manufacturing specifications; or IndiaCode 34 (d) the product does not conform to the express warranty;",
+      "citation_gloss": "",
+      "suggested_question": "How will the manufacturer replace or repair the defective washing machine under the express warranty?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central consumer protection law across India",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 2,
+      "clause_page": 1,
+      "clause_text": "Clause 2: Consumer Commission Remedies & Unfair Contract By completing payment, the buyer waives all rights to claim compensation or file a consumer complaint for deficiency in service or product liability before the District Commission.",
+      "clause_type": "deficiency_in_service",
+      "risk_level": "review",
+      "explanation": "The clause attempts to make the buyer waive rights to claim compensation or file a consumer complaint before the District Commission. Under the law, a complainant can file a complaint regarding defects, deficiencies, or unfair practices to obtain relief, making this clause potentially unfair and worth reviewing.",
+      "rule_doc": "consumer_protection_act_2019.pdf",
+      "rule_section": "section 10;",
+      "rule_excerpt": "“complaint” means any allegation in writing, made by a complainant for obtaining any relief provided by or under this Act, that— (i) an unfair contract or unfair trade practice or a restrictive trade practice has been adopted by any trader or service provider; (ii) the goods bought by him or agreed to be bought by him suffer from one or more defects; (iii) the services hired or availed of or agreed to be hired or availed of by him suffer from any deficiency;",
+      "citation_gloss": "",
+      "suggested_question": "Why does this agreement require the buyer to waive statutory rights to approach the District Commission for compensation or consumer complaints?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central consumer protection law across India",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 3,
+      "clause_page": 1,
+      "clause_text": "Clause 3: Product Manufacturer Express Warranty & Faulty Goods The product failed due to a defective component and did not conform to the express warranty provided on the product, yet compensation or replacement was refused.",
+      "clause_type": "defective_goods",
+      "risk_level": "review",
+      "explanation": "Refusing compensation or replacement when a product contains a manufacturing defect or does not conform to the express warranty is potentially unfair under the applicable product liability provisions.",
+      "rule_doc": "consumer_protection_act_2019.pdf",
+      "rule_section": "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product",
+      "rule_excerpt": "A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or (b) the product is defective in design; or (c) there is a deviation from manufacturing specifications; or IndiaCode 34 (d) the product does not conform to the express warranty;",
+      "citation_gloss": "",
+      "suggested_question": "What is the specific policy or reason for refusing replacement or compensation for a product that failed due to a defective component and did not conform to the express warranty?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central consumer protection law across India",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    }
+  ]
+}

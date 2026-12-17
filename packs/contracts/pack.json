@@ -1,0 +1,59 @@
+{
+  "label": "Contracts & Agreements",
+  "checklist": [
+    "payment",
+    "termination",
+    "liability",
+    "indemnity",
+    "penalty",
+    "dispute_resolution",
+    "restraint_of_trade",
+    "other"
+  ],
+  "topic_keywords": {
+    "payment": ["payment", "consideration", "invoice", "fee", "dues", "milestone", "non-payment"],
+    "termination": ["termination", "terminate", "cancel", "notice period", "breach", "rescind"],
+    "liability": ["liability", "limitation of liability", "damages", "loss", "consequential"],
+    "indemnity": ["indemnity", "indemnify", "hold harmless", "third party claim"],
+    "penalty": ["penalty", "liquidated damages", "forfeit", "fine", "late fee"],
+    "dispute_resolution": ["arbitration", "jurisdiction", "mediation", "dispute resolution", "governing law", "court"],
+    "restraint_of_trade": ["restraint of trade", "non-compete", "non compete", "exclusivity", "solicitation"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "law-backed",
+  "coverage_note": "Backed by central contract, specific relief, limitation, and stamp schedule statutes.",
+  "documents": [
+    {
+      "file": "indian_contract_act_1872.pdf",
+      "doc_name": "Indian Contract Act, 1872",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central statute governing formation, performance, and breach of contracts"
+    },
+    {
+      "file": "specific_relief_act_1963.pdf",
+      "doc_name": "Specific Relief Act, 1963",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central statute on specific performance and injunctions"
+    },
+    {
+      "file": "limitation_act_1963.pdf",
+      "doc_name": "Limitation Act, 1963",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central limitation periods for contract suits"
+    },
+    {
+      "file": "indian_Stamp_Act_schedule.pdf",
+      "doc_name": "Indian Stamp Act Schedule",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Stamp duty schedule; state amendments may apply"
+    }
+  ]
+}

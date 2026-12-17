@@ -1,0 +1,49 @@
+{
+  "label": "Criminal Law & Complaints",
+  "checklist": [
+    "fir_complaint",
+    "cheating_fraud",
+    "threat_intimidation",
+    "assault_injury",
+    "bail_arrest",
+    "evidence_record",
+    "other"
+  ],
+  "topic_keywords": {
+    "fir_complaint": ["fir", "police complaint", "zero fir", "station", "magistrate"],
+    "cheating_fraud": ["cheating", "fraud", "forgery", "impersonation", "misappropriation"],
+    "threat_intimidation": ["threat", "intimidation", "blackmail", "extortion", "stalking"],
+    "assault_injury": ["assault", "hurt", "injury", "violence", "attack"],
+    "bail_arrest": ["arrest", "bail", "custody", "remand", "notice", "summons"],
+    "evidence_record": ["evidence", "electronic record", "cctv", "screenshot", "witness"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "law-backed",
+  "coverage_note": "Backed by BNS 2023, BNSS 2023, and BSA 2023 central statutes.",
+  "documents": [
+    {
+      "file": "Bharatiya_Nyaya_Sanhita_2023.pdf",
+      "doc_name": "Bharatiya Nyaya Sanhita, 2023",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central substantive criminal code"
+    },
+    {
+      "file": "Bharatiya_Nagarik_Suraksha_Sanhita_2023.pdf",
+      "doc_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central criminal procedure code"
+    },
+    {
+      "file": "Bharatiya_Sakshya_Adhiniyam_2023.pdf",
+      "doc_name": "Bharatiya Sakshya Adhiniyam, 2023",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central law of evidence"
+    }
+  ]
+}

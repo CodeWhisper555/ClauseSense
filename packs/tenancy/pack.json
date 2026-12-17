@@ -1,0 +1,65 @@
+{
+  "label": "Tenancy & Rental Housing",
+  "checklist": [
+    "security_deposit",
+    "rent_escalation",
+    "lock_in",
+    "eviction_notice",
+    "maintenance",
+    "penalty",
+    "other"
+  ],
+  "topic_keywords": {
+    "security_deposit": ["security deposit", "deposit", "refund", "advance", "caution money"],
+    "rent_escalation": ["rent increase", "escalation", "hike", "enhancement", "revision"],
+    "lock_in": ["lock-in", "lock in", "minimum stay", "early exit", "vacate early"],
+    "eviction_notice": ["eviction", "evict", "notice to quit", "vacate", "termination", "lease expiry"],
+    "maintenance": ["maintenance", "repairs", "wear and tear", "plumbing", "electricity", "society charges"],
+    "penalty": ["penalty", "forfeit", "forfeiture", "deduction", "late fee", "fine"]
+  },
+  "uses_state_law": true,
+  "coverage_level": "law-backed",
+  "coverage_note": "Includes central property/registration/limitation statutes and Andhra Pradesh tenancy text (commencement unverified).",
+  "documents": [
+    {
+      "file": "ap_tenancy_2017.pdf",
+      "doc_name": "Andhra Pradesh Residential and Non-Residential Premises Tenancy Act, 2017",
+      "jurisdiction": "AP",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Commencement not verified; urban areas and mandal headquarters only"
+    },
+    {
+      "file": "transfer_of_property_act_1882.pdf",
+      "doc_name": "Transfer of Property Act, 1882",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "General central law on leases of immovable property"
+    },
+    {
+      "file": "registration_act_1908.pdf",
+      "doc_name": "Registration Act, 1908",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Governs registration of lease instruments"
+    },
+    {
+      "file": "indian_Stamp_Act_schedule.pdf",
+      "doc_name": "Indian Stamp Act Schedule",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Stamp duty schedule; state amendments may apply"
+    },
+    {
+      "file": "limitation_act_1963.pdf",
+      "doc_name": "Limitation Act, 1963",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central limitation periods for civil claims"
+    }
+  ]
+}

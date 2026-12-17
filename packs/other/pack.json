@@ -1,0 +1,14 @@
+{
+  "label": "Other / General Legal Issue",
+  "checklist": [
+    "general_dispute",
+    "other"
+  ],
+  "topic_keywords": {
+    "general_dispute": ["dispute", "notice", "complaint", "legal aid", "help"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "guided",
+  "coverage_note": "Guided only: structured fact collection and legal-aid referral.",
+  "documents": []
+}

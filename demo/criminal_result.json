@@ -1,0 +1,186 @@
+{
+  "demo_name": "criminal",
+  "saved_at": "2026-12-17T10:21:24.101193+00:00",
+  "pipeline_result": {
+    "case_id": "case_084c155e60",
+    "status": "ok",
+    "coverage": "law-backed",
+    "category": "criminal",
+    "classification": {
+      "suggested_category": "criminal",
+      "supported": true,
+      "confirmed": true,
+      "model_used": "",
+      "reason": "Confirmed by user."
+    },
+    "retrieval": {
+      "status": "ok",
+      "blocked": false,
+      "pack_id": "criminal",
+      "jurisdiction_mode": "central",
+      "hits": [
+        {
+          "chunk": {
+            "chunk_id": "Bharatiya_Nyaya_Sanhita_2023.pdf::s702_1",
+            "doc": "Bharatiya_Nyaya_Sanhita_2023.pdf",
+            "doc_name": "Bharatiya Nyaya Sanhita, 2023",
+            "section": "318. Cheating.—(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the",
+            "page": 95,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central substantive criminal code",
+            "text": "318. Cheating.—(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat. Explanation.—A dishonest concealment of facts is a deception within the meaning of this section. Illustrations. (a) A, by falsely pretending to be in the Civil Service, intentionally deceives Z, and thus dishonestly induces Z to let him have on credit goods for which he does not mean to pay. A cheats. (b) A, by putting a counterfeit mark on an article, intentionally deceives Z into a belief that this",
+            "word_count": 155
+          },
+          "score": 0.6545881032943726
+        },
+        {
+          "chunk": {
+            "chunk_id": "Bharatiya_Nyaya_Sanhita_2023.pdf::s704_2",
+            "doc": "Bharatiya_Nyaya_Sanhita_2023.pdf",
+            "doc_name": "Bharatiya Nyaya Sanhita, 2023",
+            "section": "article corresponds with the sample, and thereby dishonestly induces Z to buy and pay for the article. A",
+            "page": 95,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central substantive criminal code",
+            "text": "Z into a belief that A means to deliver to Z a certain quantity of indigo plant which he does not intend to deliver, and thereby dishonestly induces Z to advance money upon the faith of such delivery. A cheats; but if A, at the time of obtaining the money, intends to deliver the indigo plant, and afterwards breaks his contract and does not deliver it, he does not cheat, but is liable only to a civil action for breach of contract. (h) A intentionally deceives Z into a belief that A has performed A’s part of a contract made with Z, which he has not performed, and thereby dishonestly induces Z to pay money. A cheats. (i) A sells and conveys an estate to B. A, knowing that in consequence of such sale he has no right to the property, sells or mortgages the same to Z, without disclosing the fact of the previous sale and conveyance to B, and receives the purchase or mortgage money from Z. A",
+            "word_count": 170
+          },
+          "score": 0.6388545036315918
+        },
+        {
+          "chunk": {
+            "chunk_id": "Bharatiya_Nyaya_Sanhita_2023.pdf::s704_1",
+            "doc": "Bharatiya_Nyaya_Sanhita_2023.pdf",
+            "doc_name": "Bharatiya Nyaya Sanhita, 2023",
+            "section": "article corresponds with the sample, and thereby dishonestly induces Z to buy and pay for the article. A",
+            "page": 95,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central substantive criminal code",
+            "text": "article corresponds with the sample, and thereby dishonestly induces Z to buy and pay for the article. A cheats. (d) A, by tendering in payment for an article a bill on a house with which A keeps no money, and by which A expects that the bill will be dishonoured, intentionally deceives Z, and thereby dishonestly induces Z to deliver the article, intending not to pay for it. A cheats. (e) A, by pledging as diamonds articles which he knows are not diamonds, intentionally deceives Z, and thereby dishonestly induces Z to lend money. A cheats. (f) A intentionally deceives Z into a belief that A means to repay any money that Z may lend to him and thereby dishonestly induces Z to lend him money, A not intending to repay it. A cheats. IndiaCode 96 (g) A intentionally deceives Z into a belief that A means to deliver to Z a certain quantity of indigo plant which he does not intend to deliver, and thereby dishonestly induces Z to",
+            "word_count": 170
+          },
+          "score": 0.6361597180366516
+        }
+      ],
+      "reason": "",
+      "llm_calls": 0
+    },
+    "answer": {
+      "status": "ok",
+      "coverage": "law-backed",
+      "summary": "A person is said to cheat when they deceive someone and fraudulently induce them to deliver property or money. This behavior is potentially unfair and worth reviewing if someone takes an advance payment without the intention to deliver.",
+      "plain_english": "A person is said to cheat when they deceive someone and fraudulently induce them to deliver property or money. This behavior is potentially unfair and worth reviewing if someone takes an advance payment without the intention to deliver.",
+      "translated_summary": null,
+      "speakable_chunks": [
+        "A person is said to cheat when they deceive someone and fraudulently induce them to deliver property or money. This behavior is potentially unfair and worth reviewing if someone takes an advance payment without the intention to deliver."
+      ],
+      "citations": [
+        {
+          "doc": "Bharatiya_Nyaya_Sanhita_2023.pdf",
+          "doc_name": "Bharatiya Nyaya Sanhita, 2023",
+          "section": "318. Cheating.—(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the",
+          "page": 95,
+          "excerpt": "318. Cheating.—(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat.",
+          "jurisdiction": "central",
+          "source_url": "",
+          "last_verified": "",
+          "applicability_note": "Central substantive criminal code"
+        }
+      ],
+      "model_used": "gemini-3.5-flash-lite",
+      "verified": true,
+      "reason": "",
+      "llm_calls": 2
+    },
+    "citations": [
+      {
+        "doc": "Bharatiya_Nyaya_Sanhita_2023.pdf",
+        "doc_name": "Bharatiya Nyaya Sanhita, 2023",
+        "section": "318. Cheating.—(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the",
+        "page": 95,
+        "excerpt": "318. Cheating.—(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat.",
+        "jurisdiction": "central",
+        "source_url": "",
+        "last_verified": "",
+        "applicability_note": "Central substantive criminal code"
+      }
+    ],
+    "procedure": {
+      "steps": [],
+      "what_follows": [],
+      "documents": [],
+      "has_verified_procedure": false,
+      "gap_notice": "Not verified, ask legal aid"
+    },
+    "urgent_message": "",
+    "reason": ""
+  },
+  "findings": [
+    {
+      "clause_index": 1,
+      "clause_page": 1,
+      "clause_text": "Clause 1: Deception & Dishonest Inducement (Cheating) A vendor deceived the complainant and fraudulently or dishonestly induced the complainant to deliver Rs. 35,000 as advance payment for machinery that was never supplied.",
+      "clause_type": "cheating_fraud",
+      "risk_level": "high",
+      "explanation": "worth reviewing: the vendor's deception and induced advance payment may constitute cheating under Section 318",
+      "rule_doc": "Bharatiya_Nyaya_Sanhita_2023.pdf",
+      "rule_section": "318. Cheating.—(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the",
+      "rule_excerpt": "Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person",
+      "citation_gloss": "",
+      "suggested_question": "Can you provide proof that the machinery was delivered or arrange a refund of the Rs. 35,000 advance?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central substantive criminal code",
+      "jurisdiction": "central",
+      "model_used": "openai/gpt-oss-120b",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 2,
+      "clause_page": 1,
+      "clause_text": "Clause 2: Admissibility of Electronic & Digital Records The complainant holds UPI transaction receipts, bank statements, and electronic chat records proving the dishonest transfer of money.",
+      "clause_type": "other",
+      "risk_level": "unknown",
+      "explanation": "Not enough evidence, not the same as safe",
+      "rule_doc": "",
+      "rule_section": "",
+      "rule_excerpt": "",
+      "citation_gloss": "",
+      "suggested_question": "",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "",
+      "jurisdiction": "",
+      "model_used": "openai/gpt-oss-120b",
+      "status": "no_evidence",
+      "verified": false
+    },
+    {
+      "clause_index": 3,
+      "clause_page": 1,
+      "clause_text": "Clause 3: Refusal to Record Information in Cognizable Case When the complainant orally gave information relating to the commission of a cognizable offence at the police station, the officer in charge refused to record it in writing and refused to provide a copy free of cost.",
+      "clause_type": "fir_complaint",
+      "risk_level": "review",
+      "explanation": "Refusing to record information relating to the commission of a cognizable offence is worth reviewing against established procedure, as information given orally must be reduced to writing.",
+      "rule_doc": "Bharatiya_Nagarik_Suraksha_Sanhita_2023.pdf",
+      "rule_section": "173. Information in cognizable cases.—(1) Every information relating to the commission of a",
+      "rule_excerpt": "173. Information in cognizable cases.—(1) Every information relating to the commission of a cognizable offence, irrespective of the area where the offence is committed, may be given orally or by electronic communication to an officer in charge of a police station, and if given— (i) orally, it shall be reduced to writing by him or under his direction, and be read over to the informant;",
+      "citation_gloss": "",
+      "suggested_question": "Can the substance of the information be sent in writing and by post to the Superintendent of Police concerned?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central criminal procedure code",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    }
+  ]
+}

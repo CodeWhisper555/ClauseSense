@@ -1,0 +1,20 @@
+{
+  "label": "RTI & Government Services",
+  "checklist": [
+    "rti_application",
+    "first_appeal",
+    "delayed_public_service",
+    "pension_ration_welfare",
+    "other"
+  ],
+  "topic_keywords": {
+    "rti_application": ["rti", "pio", "information", "public authority", "records"],
+    "first_appeal": ["first appeal", "no reply", "refused information", "appellate authority"],
+    "delayed_public_service": ["delay", "certificate", "municipality", "revenue office", "grievance"],
+    "pension_ration_welfare": ["pension", "ration card", "welfare", "benefit", "aadhaar seeding"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "guided",
+  "coverage_note": "No RTI Act PDFs loaded yet; guided intake and legal-aid referral only.",
+  "documents": []
+}

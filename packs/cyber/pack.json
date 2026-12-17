@@ -1,0 +1,22 @@
+{
+  "label": "Cyber Fraud & UPI Scams",
+  "checklist": [
+    "upi_bank_fraud",
+    "phishing_account_hack",
+    "identity_impersonation",
+    "online_harassment",
+    "evidence_preservation",
+    "other"
+  ],
+  "topic_keywords": {
+    "upi_bank_fraud": ["upi", "unauthorized transaction", "otp", "scam", "debited", "fraud transfer"],
+    "phishing_account_hack": ["hacked", "phishing", "link", "account takeover", "compromised"],
+    "identity_impersonation": ["fake profile", "impersonation", "morphed", "deepfake"],
+    "online_harassment": ["cyberbullying", "sextortion", "blackmail", "abusive messages"],
+    "evidence_preservation": ["transaction id", "utr", "screenshot", "bank statement", "url"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "guided",
+  "coverage_note": "No IT Act PDFs loaded yet; guided intake and legal-aid referral only.",
+  "documents": []
+}

@@ -1,0 +1,22 @@
+{
+  "label": "Family & Maintenance",
+  "checklist": [
+    "maintenance_alimony",
+    "domestic_protection",
+    "child_custody",
+    "marriage_registration",
+    "inheritance_partition",
+    "other"
+  ],
+  "topic_keywords": {
+    "maintenance_alimony": ["maintenance", "alimony", "support", "expenses"],
+    "domestic_protection": ["domestic", "cruelty", "harassment", "dowry", "protection"],
+    "child_custody": ["custody", "visitation", "child", "guardianship"],
+    "marriage_registration": ["marriage", "certificate", "registration", "divorce"],
+    "inheritance_partition": ["inheritance", "partition", "ancestral property", "will", "succession"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "guided",
+  "coverage_note": "No statutory family-law PDFs loaded yet; guided intake and legal-aid referral only.",
+  "documents": []
+}

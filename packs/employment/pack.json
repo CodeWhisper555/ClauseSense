@@ -1,0 +1,22 @@
+{
+  "label": "Employment & Unpaid Wages",
+  "checklist": [
+    "unpaid_wages",
+    "termination_notice",
+    "experience_relieving_letter",
+    "workplace_harassment",
+    "provident_fund_gratuity",
+    "other"
+  ],
+  "topic_keywords": {
+    "unpaid_wages": ["salary", "wages", "unpaid", "overtime", "dues", "full and final"],
+    "termination_notice": ["fired", "terminated", "notice pay", "retrenchment", "resignation"],
+    "experience_relieving_letter": ["relieving letter", "experience certificate", "fnf", "documents withheld"],
+    "workplace_harassment": ["harassment", "hostile", "posh", "discrimination"],
+    "provident_fund_gratuity": ["pf", "epf", "provident fund", "gratuity", "esi"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "guided",
+  "coverage_note": "No statutory employment PDFs loaded yet; guided intake and legal-aid referral only.",
+  "documents": []
+}

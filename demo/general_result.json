@@ -1,0 +1,66 @@
+{
+  "demo_name": "general",
+  "saved_at": "2026-12-17T10:21:24.106057+00:00",
+  "pipeline_result": {
+    "case_id": "case_3302ff2b5e",
+    "status": "guided",
+    "coverage": "guided",
+    "category": "other",
+    "classification": {
+      "suggested_category": "other",
+      "supported": true,
+      "confirmed": true,
+      "model_used": "",
+      "reason": "Confirmed by user."
+    },
+    "retrieval": null,
+    "answer": {
+      "status": "guided",
+      "coverage": "guided",
+      "summary": "No verified law loaded (Guided only: structured fact collection and legal-aid referral.). No verified law loaded for this category. Automated guidance cannot state statutory sections, deadlines, fees, or forums. Please share your facts carefully and consult a qualified lawyer or free legal-aid clinic (NALSA 15100).",
+      "plain_english": "No verified law loaded (Guided only: structured fact collection and legal-aid referral.). No verified law loaded for this category. Automated guidance cannot state statutory sections, deadlines, fees, or forums. Please share your facts carefully and consult a qualified lawyer or free legal-aid clinic (NALSA 15100).",
+      "translated_summary": null,
+      "speakable_chunks": [
+        "No verified law loaded (Guided only: structured fact collection and legal-aid referral.). No verified law loaded for this category.",
+        "Automated guidance cannot state statutory sections, deadlines, fees, or forums. Please share your facts carefully and consult a qualified lawyer or free legal-aid clinic (NALSA 15100)."
+      ],
+      "citations": [],
+      "model_used": "",
+      "verified": false,
+      "reason": "No verified law loaded",
+      "llm_calls": 0
+    },
+    "citations": [],
+    "procedure": {
+      "steps": [],
+      "what_follows": [],
+      "documents": [],
+      "has_verified_procedure": false,
+      "gap_notice": "Not verified, ask legal aid"
+    },
+    "urgent_message": "",
+    "reason": "No verified law loaded"
+  },
+  "findings": [
+    {
+      "clause_index": 1,
+      "clause_page": 1,
+      "clause_text": "[SYNTHETIC DEMO — NO REAL PII] I ordered a washing machine online for Rs. 24,500 and paid via UPI. The machine arrived with a damaged drum and stopped working on day two. Despite raising three support tickets with the seller over two weeks, they are refusing replacement or refund.",
+      "clause_type": "other",
+      "risk_level": "unknown",
+      "explanation": "No verified law loaded (Guided only: structured fact collection and legal-aid referral.). No verified law loaded for this category. Automated guidance cannot state statutory sections, deadlines, fees, or forums. Please share your facts carefully and consult a qualified lawyer or free legal-aid clinic (NALSA 15100).",
+      "rule_doc": "",
+      "rule_section": "",
+      "rule_excerpt": "",
+      "citation_gloss": "",
+      "suggested_question": "Would you like a lawyer to review this clause?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "",
+      "jurisdiction": "",
+      "model_used": "",
+      "status": "guided",
+      "verified": false
+    }
+  ]
+}

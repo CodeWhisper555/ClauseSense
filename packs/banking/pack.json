@@ -1,0 +1,35 @@
+{
+  "label": "Banking, Loans & NBFCs",
+  "checklist": [
+    "interest_rate",
+    "fees_charges",
+    "penal_charges",
+    "repayment",
+    "prepayment",
+    "default_recovery",
+    "key_facts_statement",
+    "other"
+  ],
+  "topic_keywords": {
+    "interest_rate": ["interest rate", "apr", "floating rate", "reset", "excess interest"],
+    "fees_charges": ["processing fee", "hidden fee", "charges", "service charge", "documentation fee"],
+    "penal_charges": ["penal charge", "penal interest", "late payment", "overdue charge"],
+    "repayment": ["emi", "repayment", "instalment", "schedule", "tenure"],
+    "prepayment": ["prepayment", "foreclosure", "closure", "early settlement"],
+    "default_recovery": ["recovery agent", "harassment", "collection", "default", "repossession", "calling at night"],
+    "key_facts_statement": ["kfs", "key facts statement", "sanction letter", "disclosure", "loan summary"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "law-backed",
+  "coverage_note": "RBI rules here cover NBFC lenders only, not banks.",
+  "documents": [
+    {
+      "file": "rbi_nbfc_conduct.pdf",
+      "doc_name": "RBI NBFC Responsible Business Conduct Directions 2025 (updated 1 July 2026)",
+      "jurisdiction": "central",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks"
+    }
+  ]
+}

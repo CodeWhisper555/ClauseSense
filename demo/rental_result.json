@@ -1,0 +1,186 @@
+{
+  "demo_name": "rental",
+  "saved_at": "2026-12-17T10:43:34.563118+00:00",
+  "pipeline_result": {
+    "case_id": "case_4da159c058",
+    "status": "ok",
+    "coverage": "law-backed",
+    "category": "tenancy",
+    "classification": {
+      "suggested_category": "tenancy",
+      "supported": true,
+      "confirmed": true,
+      "model_used": "",
+      "reason": "Confirmed by user."
+    },
+    "retrieval": {
+      "status": "ok",
+      "blocked": false,
+      "pack_id": "tenancy",
+      "jurisdiction_mode": "AP",
+      "hits": [
+        {
+          "chunk": {
+            "chunk_id": "indian_Stamp_Act_schedule.pdf::s1152_3",
+            "doc": "indian_Stamp_Act_schedule.pdf",
+            "doc_name": "Indian Stamp Act Schedule",
+            "section": "35. LEASE, including an under-lease or sub-lease and any",
+            "page": 293,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Stamp duty schedule; state amendments may apply",
+            "text": "the lease purports to be for a term exceeding one hundred years, or in perpetuity. The same duty as a conveyance (No.23) for a consideration equal in the case of a lease granted solely for agricultural purposes to one tenth and in any other case to one-sixth of the whole amount of rents which would be paid or delivered in respect of the first fifty years of the lease. (viii) where the lease does not purport to be for any definite term. The same duty as a Conveyance (No. 23) for a consideration equal to three times the amount or value of the average annual rent which would be paid or delivered for the first ten years if the lease continued so long. IndiaCode 295 (b) where the lease is granted for a fine or premium or for money advanced and where no rent is reserved. The same duty as a Conveyance (No. 23) for a consideration equal to the amount or value of such fine or premium or advanced",
+            "word_count": 170
+          },
+          "score": 0.7078576683998108
+        },
+        {
+          "chunk": {
+            "chunk_id": "indian_Stamp_Act_schedule.pdf::s1198_2",
+            "doc": "indian_Stamp_Act_schedule.pdf",
+            "doc_name": "Indian Stamp Act Schedule",
+            "section": "65. Warrant for goods, that is to say, any instrument",
+            "page": 306,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Stamp duty schedule; state amendments may apply",
+            "text": "value of the consideration for such conveyance as set forth therein does not exceed ₹ 1, 000 10 (ii) Where it exceeds ₹ 1, 000 1 %” [Vide Arunachal Pradesh Act 16 of 2018, s. 2] Uttaranchal Amendment of 2 (Schedule 1-B of Act No. II of 1899.—In (schedule 1-B) of the Indian Stamp Act, 1899:-- (a) In Article 35 (Lease)- (i) in Clause (a) for sub-clause (VI), (VII), and (VIII), the following clause shall be substituted, namely:-- “(VI) Where the lease purports to be for a term exceeding thirty years or in perpetuity or does not purpose to be for any definite term. The same duty as a Conveyance (No. 23 clause (a)), for a consideration equal the market value of property which is the subject of the lease.” (iii) for clause (b) and (c), the following clause shall be substituted, namely:-- IndiaCode 307 (b) Where the lease is granted for a fine or premium or for money advanced and Where no rent is reserved:- (i) Where the lease",
+            "word_count": 170
+          },
+          "score": 0.6896955370903015
+        },
+        {
+          "chunk": {
+            "chunk_id": "indian_Stamp_Act_schedule.pdf::s1103_1",
+            "doc": "indian_Stamp_Act_schedule.pdf",
+            "doc_name": "Indian Stamp Act Schedule",
+            "section": "“34. INDEMNITY BOND.",
+            "page": 273,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Stamp duty schedule; state amendments may apply",
+            "text": "“34. INDEMNITY BOND. INSPECTORSHIP DEED; see composition- Deed No. 22 The same duty as a security Bond (No. 57) for the same amount. “35. LEASE-including and under lease or sub-lease and any agreement to let or sub-let:- (a)Whereby such lease the rent is fixed and no premium is paid or delivered:- (i) Where the lease purports to be for a term of less than one year; The same duty as a Bond (No. 15) for the whole amount payable or deliverable under such lease. (ii) Where the lease purports to be for a term of not less than one year but not more than five years; The same duty as a Bond (No.15) for the amount or value of the average annual rent reserved. IndiaCode 274 (iii) Where the lease purports to be for a term exceeding five years and not exceeding ten years; The same duty as a conveyance (No.23) for a consideration equal to the amount or value of the average annual rent reserved (iv) Where the lease",
+            "word_count": 170
+          },
+          "score": 0.6879333257675171
+        }
+      ],
+      "reason": "",
+      "llm_calls": 0
+    },
+    "answer": {
+      "status": "ok",
+      "coverage": "law-backed",
+      "summary": "Applicability depends on the property and commencement/area notifications, but the lease provisions regarding stamp duty are worth reviewing. Where the lease purports to be for a term of not less than one year but not more than five years, it requires the same duty as a Bond for the amount or value of the average annual rent reserved.",
+      "plain_english": "Applicability depends on the property and commencement/area notifications, but the lease provisions regarding stamp duty are worth reviewing. Where the lease purports to be for a term of not less than one year but not more than five years, it requires the same duty as a Bond for the amount or value of the average annual rent reserved.",
+      "translated_summary": null,
+      "speakable_chunks": [
+        "Applicability depends on the property and commencement/area notifications, but the lease provisions regarding stamp duty are worth reviewing. Where the lease purports to be for a term of not less than one year but not more than five years, it requires the same duty as a Bond for the amount or value of the average annual rent reserved."
+      ],
+      "citations": [
+        {
+          "doc": "indian_Stamp_Act_schedule.pdf",
+          "doc_name": "Indian Stamp Act Schedule",
+          "section": "“34. INDEMNITY BOND.",
+          "page": 273,
+          "excerpt": "Where the lease purports to be for a term of not less than one year but not more than five years; The same duty as a Bond (No.15) for the amount or value of the average annual rent reserved.",
+          "jurisdiction": "central",
+          "source_url": "",
+          "last_verified": "",
+          "applicability_note": "Stamp duty schedule; state amendments may apply"
+        }
+      ],
+      "model_used": "gemini-3.5-flash-lite",
+      "verified": true,
+      "reason": "",
+      "llm_calls": 2
+    },
+    "citations": [
+      {
+        "doc": "indian_Stamp_Act_schedule.pdf",
+        "doc_name": "Indian Stamp Act Schedule",
+        "section": "“34. INDEMNITY BOND.",
+        "page": 273,
+        "excerpt": "Where the lease purports to be for a term of not less than one year but not more than five years; The same duty as a Bond (No.15) for the amount or value of the average annual rent reserved.",
+        "jurisdiction": "central",
+        "source_url": "",
+        "last_verified": "",
+        "applicability_note": "Stamp duty schedule; state amendments may apply"
+      }
+    ],
+    "procedure": {
+      "steps": [],
+      "what_follows": [],
+      "documents": [],
+      "has_verified_procedure": false,
+      "gap_notice": "Not verified, ask legal aid"
+    },
+    "urgent_message": "",
+    "reason": ""
+  },
+  "findings": [
+    {
+      "clause_index": 1,
+      "clause_page": 1,
+      "clause_text": "Clause 1: Lease Term, Registration & Written Instrument This lease for the residential premises in Vijayawada, Andhra Pradesh is granted for a term exceeding one year at a monthly rent of Rs. 15,000, and the instrument requires registration and applicable stamp duty.",
+      "clause_type": "other",
+      "risk_level": "review",
+      "explanation": "The lease is for a term exceeding one year, and applicability of stamp duty and registration depends on the property and notifications. For a lease of not less than one year but not more than five years, the stamp duty corresponds to the amount or value of the average annual rent reserved, which is worth reviewing. Applicability depends on the property location and commencement notifications.",
+      "rule_doc": "indian_Stamp_Act_schedule.pdf",
+      "rule_section": "“34. INDEMNITY BOND.",
+      "rule_excerpt": "Where the lease purports to be for a term of not less than one year but not more than five years; The same duty as a Bond (No.15) for the amount or value of the average annual rent reserved.",
+      "citation_gloss": "",
+      "suggested_question": "What specific stamp duty and registration charges apply to this lease in Andhra Pradesh?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Stamp duty schedule; state amendments may apply",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 2,
+      "clause_page": 1,
+      "clause_text": "Clause 2: Notice to Terminate Monthly Lease & Handover To determine a lease from month to month, written notice of termination is required before the lessee puts the lessor into possession of the property.",
+      "clause_type": "other",
+      "risk_level": "unknown",
+      "explanation": "Not enough evidence, not the same as safe",
+      "rule_doc": "",
+      "rule_section": "",
+      "rule_excerpt": "",
+      "citation_gloss": "",
+      "suggested_question": "",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "",
+      "jurisdiction": "",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "no_evidence",
+      "verified": false
+    },
+    {
+      "clause_index": 3,
+      "clause_page": 1,
+      "clause_text": "Clause 3: Repairs & Tenant Maintenance Obligations The tenant shall keep the premises in good condition subject to reasonable wear and tear, while major structural repairs remain with the landlord.",
+      "clause_type": "maintenance",
+      "risk_level": "low",
+      "explanation": "The clause aligns with general principles regarding tenant maintenance and reasonable wear and tear, making it worth reviewing for clarity on minor versus major repairs. Applicability depends on the property location and commencement notifications.",
+      "rule_doc": "transfer_of_property_act_1882.pdf",
+      "rule_section": "4. The words “with the previous sanction of the Governor General in Council” omitted by A. O. 1937.",
+      "rule_excerpt": "the lessee is bound to keep, and on the termination of the lease to restore, the property in as good condition as it was in at the time when he was put in possession, subj ect only to the changes caused by reasonable wear and tear or irresistible force",
+      "citation_gloss": "",
+      "suggested_question": "Can we clarify exactly which specific maintenance items fall under the tenant's responsibility versus the landlord's?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "General central law on leases of immovable property",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    }
+  ]
+}

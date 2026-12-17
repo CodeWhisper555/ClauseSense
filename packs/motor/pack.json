@@ -1,0 +1,20 @@
+{
+  "label": "Traffic & Motor Accidents",
+  "checklist": [
+    "accident_injury_claim",
+    "vehicle_damage",
+    "insurance_denial",
+    "challan_dispute",
+    "other"
+  ],
+  "topic_keywords": {
+    "accident_injury_claim": ["accident", "hit", "injury", "mact", "compensation", "rash driving"],
+    "vehicle_damage": ["vehicle damage", "repair", "collision", "surveyor"],
+    "insurance_denial": ["motor insurance", "claim rejected", "third party", "policy"],
+    "challan_dispute": ["challan", "traffic fine", "license", "rc", "lok adalat"]
+  },
+  "uses_state_law": false,
+  "coverage_level": "guided",
+  "coverage_note": "No Motor Vehicles Act PDFs loaded yet; guided intake and legal-aid referral only.",
+  "documents": []
+}

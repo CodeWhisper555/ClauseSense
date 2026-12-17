@@ -1,0 +1,186 @@
+{
+  "demo_name": "contract",
+  "saved_at": "2026-12-17T10:19:47.712187+00:00",
+  "pipeline_result": {
+    "case_id": "case_e25e147ae5",
+    "status": "ok",
+    "coverage": "law-backed",
+    "category": "contracts",
+    "classification": {
+      "suggested_category": "contracts",
+      "supported": true,
+      "confirmed": true,
+      "model_used": "",
+      "reason": "Confirmed by user."
+    },
+    "retrieval": {
+      "status": "ok",
+      "blocked": false,
+      "pack_id": "contracts",
+      "jurisdiction_mode": "central",
+      "hits": [
+        {
+          "chunk": {
+            "chunk_id": "indian_contract_act_1872.pdf::s204_1",
+            "doc": "indian_contract_act_1872.pdf",
+            "doc_name": "Indian Contract Act, 1872",
+            "section": "10. What agreements are contracts.—All agreements are contracts if they are made by the free",
+            "page": 13,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central statute governing formation, performance, and breach of contracts",
+            "text": "10. What agreements are contracts.—All agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not hereby expressly declared to be void. Nothing herein contained shall affect any law in force in 1[India] and not hereby expressly repealed by which any contract is required to be made in writing2 or in the presence of witnesses, or any law relating to the registration of documents.",
+            "word_count": 81
+          },
+          "score": 0.5937128067016602
+        },
+        {
+          "chunk": {
+            "chunk_id": "limitation_act_1963.pdf::s134_1",
+            "doc": "limitation_act_1963.pdf",
+            "doc_name": "Limitation Act, 1963",
+            "section": "55. For compensation for the breach of",
+            "page": 17,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central limitation periods for contract suits",
+            "text": "55. For compensation for the breach of any contract, express or implied not herein specially provided for. Three years. When the contract is broken or (where there are successive breaches) when the breach in respect of which the suit is instituted occurs or (where the breach is continuing) when it ceases. IndiaCode 18 Description of suit Period of limitation Time from which period begins to run",
+            "word_count": 66
+          },
+          "score": 0.5716297626495361
+        },
+        {
+          "chunk": {
+            "chunk_id": "indian_contract_act_1872.pdf::s222_1",
+            "doc": "indian_contract_act_1872.pdf",
+            "doc_name": "Indian Contract Act, 1872",
+            "section": "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from",
+            "page": 18,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Central statute governing formation, performance, and breach of contracts",
+            "text": "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void. Exception 1.—Saving of agreement not to carry on business of which good-will is sold.—One who sells the good-will of a business may agree with the buyer to refrain from carrying on a similar business, within specified local limits, so long as the buyer, or any person deriving title to the good-will from him, carries on a like business therein, provided that such limits appear to the Court reasonable, regard being had to the nature of the business. 1* * * * *.",
+            "word_count": 112
+          },
+          "score": 0.5590733289718628
+        }
+      ],
+      "reason": "",
+      "llm_calls": 0
+    },
+    "answer": {
+      "status": "ok",
+      "coverage": "law-backed",
+      "summary": "Every agreement by which any person is restrained from exercising a lawful profession, trade, or business of any kind is to that extent void. This restriction on trade is potentially unfair.",
+      "plain_english": "Every agreement by which any person is restrained from exercising a lawful profession, trade, or business of any kind is to that extent void. This restriction on trade is potentially unfair.",
+      "translated_summary": null,
+      "speakable_chunks": [
+        "Every agreement by which any person is restrained from exercising a lawful profession, trade, or business of any kind is to that extent void. This restriction on trade is potentially unfair."
+      ],
+      "citations": [
+        {
+          "doc": "indian_contract_act_1872.pdf",
+          "doc_name": "Indian Contract Act, 1872",
+          "section": "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from",
+          "page": 18,
+          "excerpt": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+          "jurisdiction": "central",
+          "source_url": "",
+          "last_verified": "",
+          "applicability_note": "Central statute governing formation, performance, and breach of contracts"
+        }
+      ],
+      "model_used": "gemini-3.5-flash-lite",
+      "verified": true,
+      "reason": "",
+      "llm_calls": 2
+    },
+    "citations": [
+      {
+        "doc": "indian_contract_act_1872.pdf",
+        "doc_name": "Indian Contract Act, 1872",
+        "section": "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from",
+        "page": 18,
+        "excerpt": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+        "jurisdiction": "central",
+        "source_url": "",
+        "last_verified": "",
+        "applicability_note": "Central statute governing formation, performance, and breach of contracts"
+      }
+    ],
+    "procedure": {
+      "steps": [],
+      "what_follows": [],
+      "documents": [],
+      "has_verified_procedure": false,
+      "gap_notice": "Not verified, ask legal aid"
+    },
+    "urgent_message": "",
+    "reason": ""
+  },
+  "findings": [
+    {
+      "clause_index": 1,
+      "clause_page": 1,
+      "clause_text": "Clause 1: Agreement in Restraint of Trade Upon termination of this consulting contract, the service provider is restrained from exercising a lawful profession, trade, or software advisory business anywhere in India for three years.",
+      "clause_type": "restraint_of_trade",
+      "risk_level": "high",
+      "explanation": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind is to that extent void. This restriction spanning three years across India is potentially unfair and worth reviewing under statutory rules.",
+      "rule_doc": "indian_contract_act_1872.pdf",
+      "rule_section": "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from",
+      "rule_excerpt": "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+      "citation_gloss": "",
+      "suggested_question": "Can this non-compete scope be narrowed to a specific region and duration, given that blanket post-termination restraints are generally void?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central statute governing formation, performance, and breach of contracts",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 2,
+      "clause_page": 1,
+      "clause_text": "Clause 2: Breach of Contract & Penalty Stipulated Where a contract is broken due to a two-day delay in a draft submission, the party in breach shall pay the full Rs. 2,00,000 named in the contract as a penalty regardless of actual damage or loss.",
+      "clause_type": "penalty",
+      "risk_level": "high",
+      "explanation": "The clause enforces a fixed penalty regardless of actual damage or loss, whereas the law entitles the injured party only to receive reasonable compensation not exceeding the amount named.",
+      "rule_doc": "indian_contract_act_1872.pdf",
+      "rule_section": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has",
+      "rule_excerpt": "reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+      "citation_gloss": "",
+      "suggested_question": "Can we modify this clause to limit recovery to reasonable compensation based on actual loss suffered rather than a fixed penalty?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central statute governing formation, performance, and breach of contracts",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 3,
+      "clause_page": 1,
+      "clause_text": "Clause 3: Indemnity & Compensation for Breach The contractor shall compensate the client for loss or damage caused by breach of contract in the usual course of things.",
+      "clause_type": "indemnity",
+      "risk_level": "low",
+      "explanation": "The clause reflects standard statutory principles regarding compensation for loss or damage naturally arising in the usual course of things from a breach, making it worth reviewing but aligned with general norms.",
+      "rule_doc": "indian_contract_act_1872.pdf",
+      "rule_section": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been",
+      "rule_excerpt": "compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach",
+      "citation_gloss": "",
+      "suggested_question": "Can we clarify what specific categories of direct loss or damage are intended to be covered under this compensation clause?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Central statute governing formation, performance, and breach of contracts",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    }
+  ]
+}

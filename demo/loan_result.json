@@ -1,0 +1,186 @@
+{
+  "demo_name": "loan",
+  "saved_at": "2026-12-17T10:19:04.149332+00:00",
+  "pipeline_result": {
+    "case_id": "case_4638af9469",
+    "status": "ok",
+    "coverage": "law-backed",
+    "category": "banking",
+    "classification": {
+      "suggested_category": "banking",
+      "supported": true,
+      "confirmed": true,
+      "model_used": "",
+      "reason": "Confirmed by user."
+    },
+    "retrieval": {
+      "status": "ok",
+      "blocked": false,
+      "pack_id": "banking",
+      "jurisdiction_mode": "central",
+      "hits": [
+        {
+          "chunk": {
+            "chunk_id": "rbi_nbfc_conduct.pdf::s40_2",
+            "doc": "rbi_nbfc_conduct.pdf",
+            "doc_name": "RBI NBFC Responsible Business Conduct Directions 2025 (updated 1 July 2026)",
+            "section": "30. An NBFC shall adhere to the following instructions in respect of all the fresh loans",
+            "page": 13,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks",
+            "text": "penal charges, i.e., no further interest computed on such charges. However, this will not affect the normal procedures for compounding of interest in the loan account. Therefore, the NBFC may charge interest on unpaid interest (including on unpaid EMI) at the contracted rate of interest till the date of remediation, and not at the penal rate of interest. Notes: (i) The material terms and conditions shall be defined, if not already done, as per the credit policy of the NBFC and they may vary from one category of 14 loan to another, and also, from lender to lender based on their own assessment. (ii) Default in repayment by the borrower is also a type of non-compliance of material terms and conditions of loan repayment contract by the borrower and penalty, if charged, for such default shall only be levied in the form of penal charges and not penal interest. Such penal charges shall be reasonable and levied by the lenders only on the amount under default in a non-discriminatory manner",
+            "word_count": 170
+          },
+          "score": 0.82441246509552
+        },
+        {
+          "chunk": {
+            "chunk_id": "rbi_nbfc_conduct.pdf::s40_3",
+            "doc": "rbi_nbfc_conduct.pdf",
+            "doc_name": "RBI NBFC Responsible Business Conduct Directions 2025 (updated 1 July 2026)",
+            "section": "30. An NBFC shall adhere to the following instructions in respect of all the fresh loans",
+            "page": 13,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks",
+            "text": "the form of penal charges and not penal interest. Such penal charges shall be reasonable and levied by the lenders only on the amount under default in a non-discriminatory manner as per their Board approved policy. Further, it shall be ensured that there is no capitalization of the penal charges i.e., no further interest computed on such charges. (iii) Additional / fresh penal charges shall not be levied on the earlier outstanding amount of penal charges. (iv) An NBFC shall follow the instructions and clarifications, if any, issued by Central Board of Indirect Taxes & Customs (CBIC) with regard to applicability of GST on penal charges. (2) The NBFC shall not introduce any additional component to the rate of interest and ensure compliance to these guidelines in both letter and spirit. (3) The NBFC shall formulate a Board approved policy on penal charges or similar charges on loans, by whatever name called. (4) The quantum of penal charges shall be reasonable and commensurate with the non-compliance of material terms and",
+            "word_count": 170
+          },
+          "score": 0.8234601616859436
+        },
+        {
+          "chunk": {
+            "chunk_id": "rbi_nbfc_conduct.pdf::s40_1",
+            "doc": "rbi_nbfc_conduct.pdf",
+            "doc_name": "RBI NBFC Responsible Business Conduct Directions 2025 (updated 1 July 2026)",
+            "section": "30. An NBFC shall adhere to the following instructions in respect of all the fresh loans",
+            "page": 13,
+            "jurisdiction": "central",
+            "source_url": "",
+            "last_verified": "",
+            "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks",
+            "text": "30. An NBFC shall adhere to the following instructions in respect of all the fresh loans availed from April 1, 2024 onwards. In case of existing loans, the switchover to new penal charges regime shall be applicable from June 30, 2024. These instructions shall be applicable to all credit facilities offered by the NBFC but shall not apply to credit cards, external commercial borrowings, trade credits (rupee / foreign currency export credit) and structured obligations which are covered under product specific directions, as also other foreign currency loans. (1) Penalty, if charged, for non-compliance of material terms and conditions of loan contract by the borrower shall be treated as ‘penal charges’ and shall not be levied in the form of ‘penal interest’ that is added to the rate of interest charged on the advances. There shall be no capitalisation of penal charges, i.e., no further interest computed on such charges. However, this will not affect the normal procedures for compounding of interest in the loan account. Therefore, the NBFC may",
+            "word_count": 170
+          },
+          "score": 0.8166403770446777
+        }
+      ],
+      "reason": "",
+      "llm_calls": 0
+    },
+    "answer": {
+      "status": "ok",
+      "coverage": "law-backed",
+      "summary": "Penalty for non-compliance with material terms must be levied as penal charges rather than as penal interest added to the advance rate. Lenders must ensure there is no capitalization or further interest computed on such penal charges.",
+      "plain_english": "Penalty for non-compliance with material terms must be levied as penal charges rather than as penal interest added to the advance rate. Lenders must ensure there is no capitalization or further interest computed on such penal charges.",
+      "translated_summary": null,
+      "speakable_chunks": [
+        "Penalty for non-compliance with material terms must be levied as penal charges rather than as penal interest added to the advance rate. Lenders must ensure there is no capitalization or further interest computed on such penal charges."
+      ],
+      "citations": [
+        {
+          "doc": "rbi_nbfc_conduct.pdf",
+          "doc_name": "RBI NBFC Responsible Business Conduct Directions 2025 (updated 1 July 2026)",
+          "section": "30. An NBFC shall adhere to the following instructions in respect of all the fresh loans",
+          "page": 13,
+          "excerpt": "Penalty, if charged, for non-compliance of material terms and conditions of loan contract by the borrower shall be treated as ‘penal charges’ and shall not be levied in the form of ‘penal interest’ that is added to the rate of interest charged on the advances. There shall be no capitalisation of penal charges, i.e., no further interest computed on such charges.",
+          "jurisdiction": "central",
+          "source_url": "",
+          "last_verified": "",
+          "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks"
+        }
+      ],
+      "model_used": "gemini-3.5-flash-lite",
+      "verified": true,
+      "reason": "",
+      "llm_calls": 2
+    },
+    "citations": [
+      {
+        "doc": "rbi_nbfc_conduct.pdf",
+        "doc_name": "RBI NBFC Responsible Business Conduct Directions 2025 (updated 1 July 2026)",
+        "section": "30. An NBFC shall adhere to the following instructions in respect of all the fresh loans",
+        "page": 13,
+        "excerpt": "Penalty, if charged, for non-compliance of material terms and conditions of loan contract by the borrower shall be treated as ‘penal charges’ and shall not be levied in the form of ‘penal interest’ that is added to the rate of interest charged on the advances. There shall be no capitalisation of penal charges, i.e., no further interest computed on such charges.",
+        "jurisdiction": "central",
+        "source_url": "",
+        "last_verified": "",
+        "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks"
+      }
+    ],
+    "procedure": {
+      "steps": [],
+      "what_follows": [],
+      "documents": [],
+      "has_verified_procedure": false,
+      "gap_notice": "Not verified, ask legal aid"
+    },
+    "urgent_message": "",
+    "reason": ""
+  },
+  "findings": [
+    {
+      "clause_index": 1,
+      "clause_page": 1,
+      "clause_text": "Clause 1: Penal Charges Treated as Compounding Penal Interest In case of non-compliance with material terms and conditions of the Rs. 80,000 NBFC loan contract, penalty shall be levied in the form of penal interest added to the rate of interest charged on the advances and compounded with overdue amounts.",
+      "clause_type": "penal_charges",
+      "risk_level": "review",
+      "explanation": "The clause states that penalty shall be levied in the form of penal interest added to the rate of interest and compounded with overdue amounts. According to the guidelines, penalty for non-compliance must be levied as penal charges and not as penal interest added to the rate of interest, and there shall be no capitalization of penal charges. Therefore, this clause is worth reviewing as it is potentially unfair.",
+      "rule_doc": "rbi_nbfc_conduct.pdf",
+      "rule_section": "30. An NBFC shall adhere to the following instructions in respect of all the fresh loans",
+      "rule_excerpt": "Penalty, if charged, for non-compliance of material terms and conditions of loan contract by the borrower shall be treated as ‘penal charges’ and shall not be levied in the form of ‘penal interest’ that is added to the rate of interest charged on the advances. There shall be no capitalisation of penal charges, i.e., no further interest computed on such charges.",
+      "citation_gloss": "",
+      "suggested_question": "Will the lender revise this clause to levy reasonable penal charges instead of adding penal interest to the rate of interest and compounding it?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 2,
+      "clause_page": 1,
+      "clause_text": "Clause 2: Vernacular Language Sanction Letter & Key Facts Statement The NBFC lender sanctioned and disbursed the loan without conveying the loan amount, annualised rate of interest, and terms and conditions in writing in the vernacular language understood by the borrower.",
+      "clause_type": "key_facts_statement",
+      "risk_level": "review",
+      "explanation": "The lender failed to convey the loan amount, annualized rate of interest, and terms and conditions in writing in the vernacular language understood by the borrower, which is worth reviewing against regulatory guidelines.",
+      "rule_doc": "rbi_nbfc_conduct.pdf",
+      "rule_section": "13. An NBFC shall convey in writing to the borrower in the vernacular language as",
+      "rule_excerpt": "13. An NBFC shall convey in writing to the borrower in the vernacular language as understood by the borrower by means of sanction letter or otherwise, the amount of loan sanctioned along with the terms and conditions including annualised rate of interest and method of application thereof and keep the acceptance of these terms and conditions by the borrower on its record.",
+      "citation_gloss": "",
+      "suggested_question": "Can the lender provide a revised sanction letter and key facts statement translated into the vernacular language understood by the borrower?",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "Applies to NBFC lenders regulated by RBI; does not cover commercial banks",
+      "jurisdiction": "central",
+      "model_used": "gemini-3.5-flash-lite",
+      "status": "ok",
+      "verified": true
+    },
+    {
+      "clause_index": 3,
+      "clause_page": 1,
+      "clause_text": "Clause 3: Recovery Agents Harassment & Repossession Grievance Redressal Upon repayment default, NBFC recovery agents may contact the borrower late in the evening after 7:00 p.m., harass the borrower's family, and repossess property without a dedicated recovery grievance redressal mechanism or notice period.",
+      "clause_type": "other",
+      "risk_level": "unknown",
+      "explanation": "Not enough evidence, not the same as safe",
+      "rule_doc": "",
+      "rule_section": "",
+      "rule_excerpt": "",
+      "citation_gloss": "",
+      "suggested_question": "",
+      "source_url": "",
+      "last_verified": "",
+      "applicability_note": "",
+      "jurisdiction": "",
+      "model_used": "openai/gpt-oss-120b",
+      "status": "no_evidence",
+      "verified": false
+    }
+  ]
+}
